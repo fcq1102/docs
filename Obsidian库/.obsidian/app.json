@@ -1,0 +1,10 @@
+{
+  "showInlineTitle": true,
+  "attachmentFolderPath": "03-资源/附件",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00-Inbox",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "showLineNumber": true,
+  "readableLineLength": true
+}
