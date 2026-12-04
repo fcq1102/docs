@@ -1,2 +1,9 @@
 .DS_Store
 **/.DS_Store
+Thumbs.db
+
+# Obsidian 运行时文件
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
