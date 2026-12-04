@@ -1,5 +1,7 @@
 # OMNIHUB 运维
 
+标签：#运维
+
 长期职责，覆盖 OmniHub 和 omniportal 两套系统的日常运维。
 
 ## 日常事项

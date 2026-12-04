@@ -1,5 +1,7 @@
 # Git 速查
 
+标签：#Git
+
 > 本机已装 Git 2.56.1（E 盘），全局身份已配：`fanchangqing / fcq1102@hotmail.com`
 
 ## 常用命令
